@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-09T07:48:49.147534-08:00",
+  "last_updated": "2026-12-09T21:22:56.741453-08:00",
   "prices": {
     "Chino Hills": {
-      "reg": "4.959",
-      "pre": "5.159"
+      "reg": "4.859",
+      "pre": "5.099"
     },
     "Ontario Bus Ctr Ontario": {
-      "reg": "4.759",
-      "pre": "5.159"
+      "reg": "4.699",
+      "pre": "5.099"
     },
     "Eastvale": {
       "reg": "4.759",
